@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Élevage de Poules Pondeuses</title>
+    <link rel="stylesheet" href="styles 3.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="LOGO.jpg" alt="Logo BRANDNAME SLOGAN">
+            </div>
+            <h1>Élevage de Poules Pondeuses</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="#presentation">Présentation</a></li>
+                    <li><a href="#nos-poules">Nos Poules</a></li>
+                    <li><a href="#achat">Acheter</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="presentation">
+        <div class="container">
+            <h2>Pourquoi élever des poules pondeuses ?</h2>
+            <p>Les poules pondeuses offrent des œufs frais et sains toute l’année. Elles participent aussi au recyclage des déchets alimentaires et sont faciles à élever.</p>
+            <img src="pulet pondeuse .jpg" alt="Poulailler avec des poules pondeuses" class="image-hover">
+        </div>
+    </section>
+
+    <section id="nos-poules">
+        <div class="container">
+            <h2>Nos Poules Pondeuses</h2>
+            <div class="produits">
+                <div class="produit">
+                    <img src="sussex.jpg" alt="Poulette Sussex" class="image-hover">
+                    <h3>Sussex</h3>
+                    <p>Ponte de 250 œufs/an - Rustique et facile à élever.</p>
+                    <p class="prix">Prix : 12€</p>
+                </div>
+                <div class="produit">
+                    <img src="marans.jpg" alt="Poule Marans" class="image-hover">
+                    <h3>Marans</h3>
+                    <p>Ponte d'œufs bruns - 200 œufs/an - Très résistante.</p>
+                    <p class="prix">Prix : 15€</p>
+                </div>
+                <div class="produit">
+                    <img src="leghorn.jpg" alt="Poule Leghorn" class="image-hover">
+                    <h3>Leghorn</h3>
+                    <p>Ponte de 280 œufs/an - Œufs blancs - Très productive.</p>
+                    <p class="prix">Prix : 10€</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="achat">
+        <div class="container">
+            <h2>Commander des Poules</h2>
+            <form action="commande.php" method="POST">
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" name="nom" required>
+
+                <label for="email">Email :</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="telephone">Téléphone :</label>
+                <input type="tel" id="telephone" name="telephone" required>
+
+                <label for="produit">Sélectionnez votre poule :</label>
+                <select id="produit" name="produit">
+                    <option value="sussex">Sussex - 12€</option>
+                    <option value="marans">Marans - 15€</option>
+                    <option value="leghorn">Leghorn - 10€</option>
+                </select>
+
+                <label for="quantite">Quantité :</label>
+                <input type="number" id="quantite" name="quantite" min="1" value="1" required>
+
+                <button type="submit">Commander</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <a href="index.html" class="btn-retour">Retour à l'accueil</a>
+            <button id="retourHaut" class="btn-retour">Retour en haut</button>
+            <p>BRANDNAME SLOGAN MEILLIEURS POULET DE LA VILLE !</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById("retourHaut").addEventListener("click", function() {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+    </script>
+</body>
+</html>

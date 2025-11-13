@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez notre élevage de poulets de chair, élevés de manière naturelle pour une viande savoureuse et de qualité. Commandez en ligne !">
+    <meta property="og:title" content="Élevage de Poulets de Chair">
+    <meta property="og:description" content="Commandez des poulets fermiers élevés avec soin dans notre exploitation familiale.">
+    <meta property="og:image" content="poulet-fermier.jpg">
+    <meta property="og:url" content="https://www.tonsite.com">
+    <title>Élevage de Poulets de Chair | Vente Directe</title>
+    <link rel="stylesheet" href="styles4.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="LOGO.jpg" alt="Logo BRANDNAME SLOGAN">
+            </div>
+            <h1>Élevage de Poulets de Chair</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="#elevage">L'Élevage</a></li>
+                    <li><a href="#produits">Nos Poulets</a></li>
+                    <li><a href="#achat">Acheter</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section Élevage -->
+        <section id="elevage">
+            <div class="container">
+                <h2>À propos de notre élevage</h2>
+                <p>Nous élevons des poulets de chair dans un environnement sain et naturel. Nos volailles sont nourries avec des aliments de qualité, garantissant une viande tendre et savoureuse.</p>
+            </div>
+        </section>
+
+        <!-- Section Produits -->
+        <section id="produits">
+            <div class="container">
+                <h2>Nos Poulets à Vendre</h2>
+                <div class="produits">
+                    <article class="produit">
+                        <img src="poulet fermier.jpg" alt="Poulet fermier prêt à cuire" loading="lazy">
+                        <h3>Poulet Fermier - 2,5 kg</h3>
+                        <p>Élevé en plein air - Nourri aux grains naturels.</p>
+                        <p class="prix">Prix : 15€</p>
+                    </article>
+                    <article class="produit">
+                        <img src="poulet sur pied.jpg" alt="Poulet sur pied vivant" loading="lazy">
+                        <h3>Poulet sur Pied - 3 kg</h3>
+                        <p>Élevage bio, croissance naturelle.</p>
+                        <p class="prix">Prix : 18€</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Achat -->
+        <section id="achat">
+            <div class="container">
+                <h2>Commander un Poulet</h2>
+                <form action="commande.php" method="POST">
+                    <label for="nom">Nom :</label>
+                    <input type="text" id="nom" name="nom" required placeholder="Votre nom">
+
+                    <label for="email">Email :</label>
+                    <input type="email" id="email" name="email" required placeholder="Votre email">
+
+                    <label for="telephone">Téléphone :</label>
+                    <input type="tel" id="telephone" name="telephone" required placeholder="Votre numéro de téléphone">
+
+                    <label for="produit">Sélectionnez votre poulet :</label>
+                    <select id="produit" name="produit">
+                        <option value="poulet-fermier">Poulet Fermier - 15€</option>
+                        <option value="poulet-sur-pied">Poulet sur Pied - 18€</option>
+                    </select>
+
+                    <label for="quantite">Quantité :</label>
+                    <input type="number" id="quantite" name="quantite" min="1" value="1" required>
+
+                    <button type="submit">Commander</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <div class="container">
+            <a href="index.html" class="btn-retour">Retour à l'accueil</a>
+            <button id="retourHaut" class="btn-retour">Retour en haut</button>
+            <P> BRANDNAME SLOGAN MEILLIEURS POULET DE LA VILLE !</P>
+        </div>
+    </footer>
+
+    <!-- Script JavaScript pour le bouton de retour en haut -->
+    <script>
+        document.getElementById("retourHaut").addEventListener("click", function() {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+    </script>
+</body>
+</html>

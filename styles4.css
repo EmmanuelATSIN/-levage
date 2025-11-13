@@ -1,0 +1,192 @@
+/* Importation d'une police Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    color: #e74c3c;
+    line-height: 1.6;
+}
+
+/* Conteneur général */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* --------- HEADER --------- */
+header {
+    background: #e74c3c;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.logo img {
+    height: 60px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #FFD700;
+}
+
+/* --------- SECTIONS --------- */
+section {
+    padding: 50px 0;
+    text-align: center;
+}
+
+h2 {
+    font-size: 2em;
+    color: #e74c3c;
+    margin-bottom: 20px;
+}
+
+/* --------- PRODUITS --------- */
+.produits {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.produit {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 280px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.produit:hover {
+    transform: translateY(-5px);
+}
+
+.produit img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.produit h3 {
+    margin: 15px 0;
+    font-size: 1.2em;
+}
+
+.prix {
+    font-weight: bold;
+    color: #E74C3C;
+}
+
+/* --------- FORMULAIRE --------- */
+form {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+form label {
+    font-weight: 600;
+    display: block;
+    margin: 10px 0 5px;
+}
+
+form input, form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form button {
+    background: #E74C3C;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background 0.3s;
+}
+
+form button:hover {
+    background: #C0392B;
+}
+
+/* --------- FOOTER --------- */
+footer {
+    background: #000000;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 50px;
+}
+
+.btn-retour {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: #e74c3c;
+    color: #2C3E50;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.btn-retour:hover {
+    background: #e74c3c;
+}
+
+/* --------- RESPONSIVE DESIGN --------- */
+@media (max-width: 768px) {
+    .produits {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    nav ul {
+        text-align: center;
+        padding: 10px 0;
+    }
+
+    nav ul li {
+        display: block;
+        margin: 5px 0;
+}
+}

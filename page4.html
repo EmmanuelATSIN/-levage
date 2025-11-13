@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prévention des Maladies - Élevage de Volaille</title>
+    <link rel="stylesheet" href="styles5.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="LOGO.jpg" alt="Logo BRANDNAME SLOGAN">
+            </div>
+            <h1>Prévention des Maladies en Élevage de Volaille</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="#hygiene">Hygiène</a></li>
+                    <li><a href="#alimentation">Alimentation</a></li>
+                    <li><a href="#vaccination">Vaccination</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hygiene">
+            <div class="container">
+                <h2>1. Hygiène et Désinfection</h2>
+                <ul>
+                    <li>Nettoyez le poulailler et désinfectez mangeoires et abreuvoirs chaque semaine.</li>
+                    <li>Utilisez des pédiluves pour éviter l’entrée de bactéries.</li>
+                    <li>Contrôlez les rongeurs et insectes pour prévenir la contamination.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="alimentation">
+            <div class="container">
+                <h2>2. Alimentation et Hydratation</h2>
+                <ul>
+                    <li>Donnez une alimentation riche en vitamines et minéraux.</li>
+                    <li>Changez l’eau tous les jours pour éviter les infections.</li>
+                    <li>Ajoutez du vinaigre de cidre dilué dans l’eau pour renforcer leur immunité.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="vaccination">
+            <div class="container">
+                <h2>3. Vaccination et Surveillance</h2>
+                <ul>
+                    <li>Vaccinez contre la maladie de Newcastle et la grippe aviaire.</li>
+                    <li>Vermifugez régulièrement avec des solutions naturelles (ail, graines de courge).</li>
+                    <li>Observez les signes de maladies (perte d’appétit, diarrhée, plumes ébouriffées).</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <h2>Nous Contacter</h2>
+                <p>Besoin d'un soin pour vos poules ? Remplissez ce formulaire et nous vous répondrons rapidement.</p>
+                <form action="traitement_contact.php" method="POST">
+                    <label for="nom">Nom :</label>
+                    <input type="text" id="nom" name="nom" required>
+
+                    <label for="email">Email :</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="telephone">Téléphone :</label>
+                    <input type="tel" id="telephone" name="telephone" required>
+
+                    <label for="message">Votre demande :</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+
+                    <button type="submit">Envoyer</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <a href="index.html" class="btn-retour">Retour à l'accueil</a>
+            <button id="retourHaut" class="btn-retour">Retour en haut</button>
+            <p>BRANDNAME SLOGAN MEILLIEURS POULET DE LA VILLE !</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById("retourHaut").addEventListener("click", function() {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+    </script>
+
+</body>
+</html>
